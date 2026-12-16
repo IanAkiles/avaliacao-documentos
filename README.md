@@ -23,3 +23,7 @@ Não publique respostas dos alunos, gabarito ou anexos com dados pessoais. Este 
 As regras de ABNT são apresentadas como orientações do material da aula, sem alegação de revisão normativa atualizada.
 
 Biblioteca PDF local: pdf-lib, licença MIT em vendor/LICENSE.md.
+
+## Conferência antes da aula
+
+Em um perfil de navegador separado, inicie uma tentativa com dados fictícios. Recarregue a página para conferir o progresso, exporte o JSON e abra o PDF gerado antes de orientar a turma. A troca de versão por URL deve ser conferida em uma tentativa nova, não em uma que já esteja salva.
